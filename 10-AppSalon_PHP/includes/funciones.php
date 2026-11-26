@@ -9,18 +9,13 @@ function obtenerServicios()
     
     require 'database.php';
     //consulta SQL    
-    $sql = 'SELECT * FROM clientes;';
+    $sql = 'SELECT * FROM servicios;';
     
     //realizar la consulta
     $consulta = mysqli_query($db, $sql);
     
-    //acceder a los resultados
-    
-    echo'<pre>';
-    var_dump(mysqli_fetch_all($consulta));
-    echo'</pre>';
-    
-    
+
+    return $consulta;
     //cerrar la conexion
     $resultado = mysqli_close($db);
     echo $resultado;
