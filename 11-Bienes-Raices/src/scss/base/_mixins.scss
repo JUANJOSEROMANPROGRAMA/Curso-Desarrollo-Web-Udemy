@@ -10,12 +10,13 @@
         @content;
     }
 }
-  
+
 @mixin desktop {
     @media (min-width: #{$desktop}) {
         @content;
     }
 }
+
 @mixin grid($columnas, $espaciado ) {
     display: grid;
     gap: $espaciado;
@@ -23,15 +24,23 @@
 }
 
 
-@mixin boton(){
+@mixin boton($bgColor,$display) {
 
-background-color: $amarillo;
-color: $blanco;
-font-weight: bold;
-text-decoration: none;
-padding: 1rem 3rem;
-text-align: center;
-margin-top: $separacion /2;
+    background-color: $bgColor;
+    color: $blanco;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 1rem 3rem;
+    text-align: center;
+    margin-top: $separacion /2;
+    display: $display;
+    
+    
+    
+    &:hover{
+    
+        background-color: darken($bgColor,5);
+    }
 
 
 
